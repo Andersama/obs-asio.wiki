@@ -1,3 +1,5 @@
+NB: feel free to add your device; the wiki can be edited by anybody.
+
 The plugin has been tested with the following devices:
 
 * focusrite saffire
