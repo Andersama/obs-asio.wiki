@@ -14,6 +14,7 @@ Additionally, it is possible to create several ASIO sources from the same device
 Due to superiour capabilities we advise the use of the bassasio plugin if you are able to compile and build the plugin for yourself.
 
 ### Build instructions for bassasio plugin ###
+Build instructions for the other versiosn of the plugin (portaudio and rtaudio are similar).
 
 #### Prerequisites: ####   
 
@@ -28,6 +29,7 @@ Due to superiour capabilities we advise the use of the bassasio plugin if you ar
 ##### Instructions for compiling the plugin as stand-alone. #####
    
 * Git clone this repo : https://github.com/pkviet/obs-asio/ : `git clone https://github.com/pkviet/obs-asio/`
+* In the obs-asio folder: `git checkout asiobass` . This will set obs-asio to the asiobass branch.
 * Git clone obs-studio: `git clone https://github.com/obsproject/obs-studio/`
 * Create a build folder in obs-asio folder
 * Open cmake-gui, choosing as build folder : obs-asio/build and main folder: obs-asio.
@@ -56,43 +58,3 @@ Due to superiour capabilities we advise the use of the bassasio plugin if you ar
 * Similarly drop bassasio.dll & bassasio.lib in $DepsPath/win64/bin or $DepsPath/win32/bin     
     * OR provide BASS\_ASIO\_LIB = filepath to library bassasio.lib ; the bassasio.dll should be dropped in the folder mentioned above.     
 *  The rest is as explained in OBS-Studio wiki.
-
-### Build instructions for RtAudio plugin ###
-
-#### Prerequisites: ####
-Same as above for plugin with bassasio, except that one needs to compile the RtAudio library.   
-   
-#### RtAudio library compilation with ASIO SDK: ####
-
-* Donwload RtAudio [HERE](http://www.music.mcgill.ca/~gary/rtaudio/) or git clone https://github.com/thestk/rtaudio.git for master HEAD.  
-* In RtAudio folder, create a build folder : mkdir build.    
-* With cmake-gui, give the paths of RtAudio folder and build folder. Click Configure and Generate.
-* Open the Project in Visual Studio. Select either Release or Debug. In the Build Menu, hit build.   
-* If you followed the instructions carefully, you should end up with : 
-    * rtaudio.dll and rtaudio_static.lib in build/Release folder.    
-
-#### Compilation of Asio Plugin. ####
-
-##### Instructions for compiling the plugin as stand-alone. #####
-
-* Git clone this repo : https://github.com/pkviet/obs-asio/
-* The build instructions are similar to those given [here](https://github.com/Palakis/obs-websocket/blob/master/BUILDING.md).  
-* The only difference is that you need to define the include and bin folders of RtAudio library (see above) with RTAUDIO\_INCLUDE\_DIR and  RTAUDIO\_LIBRARY .    
-
-
-##### Compile the plugin as well as OBS-Studio #####
-
-* `git clone https://github.com/pkviet/obs-studio`    
-* In obs-studio folder, `git checkout asiort` (select asiort branch).        
-* compile following instructions given in OBS Studio wiki [here](https://github.com/jp9000/obs-studio/wiki/install-instructions#windows-build-directions)      
-* In particular, the locations of 'rtaudio.dll', 'rtaudio.h' and 'rtaudio\_static.lib' must be given to cmake (cmake-gui).    
-* Either drop rtaudio.h in the deps/win64/include or deps/win32/include folder (given by DepsPath)    
-    * OR indicate RTAUDI\O_INCLUDE_DIR = path to dir with rtaudio.h   
-* Similarly drop rtaudio.dll & rtaudio\_static.lib in deps/win64/bin or win32/bin
-    * OR provide RTAUDIO\_LIBRARY = filepath to libraries.
-*  The rest is as explained in OBS Studio wiki.
-    
-### Build instructions for PortAudio plugin ###
-
-* This is similar to RtAudio.  
-* Check the CMakelists.txt file for info on the parameters to define and libs to include.  
