@@ -1,7 +1,7 @@
 * Check the Releases section [here](https://github.com/pkviet/obs-asio/releases).
 * Download and install the latest installer.
 * The binaries were built using the portaudio library along with our open source openasio sdk, which implements the asio sdk in compliance with GPL v2+.
-* The version of the plugin based on bassasio is better but can not be released; you'll have to compile it yourself. Check the Build instructions in this wiki.
+* The version of the plugin based on bassasio is better but can not be released; you'll have to compile it yourself. Check the [Build Instructions](https://github.com/pkviet/obs-asio/wiki/Compilation-instructions) in this wiki.
 
 # Screenshots and How to use #
 * Add an **Asio Input** source in OBS Studio Source Panel. 
