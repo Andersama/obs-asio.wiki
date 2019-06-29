@@ -58,3 +58,14 @@ Build instructions for the other versiosn of the plugin (portaudio and rtaudio a
 * Similarly drop bassasio.dll & bassasio.lib in $DepsPath/win64/bin or $DepsPath/win32/bin     
     * OR provide BASS\_ASIO\_LIB = filepath to library bassasio.lib ; the bassasio.dll should be dropped in the folder mentioned above.     
 *  The rest is as explained in OBS-Studio wiki.
+
+#### Usage ####
+* Once the plugin is installed, there will appear a new source: Asio Input.
+![source](https://i.imgur.com/2axIWwM.png)
+* Create an `Asio Input` source; its Properties window opens up:
+![props](https://i.imgur.com/13Sz4YK.png)
+* Set the sample rate, bitdepth (sample size) and buffer size.
+* Make sure the settings you've just picked correspond to those set by the asio driver of your device. You can access your driver through the `ASIO driver control panel` button (see screenshot above).
+* In the Source Properties window, select the input channels of your asio device (Rearoute in the previous screenshot).
+  * OBS Channel 1 is the first audio output channel, etc. For stereo there are obviously two output channels. For surround sound output, there will be more: ex for 7.1 surround there will be 8 entries from OBS channel 1 to OBS Channel 8.
+  * The drop downs for OBS Channels 1-8 allow routing from input channels of the asio device to output channels of obs-studio.
