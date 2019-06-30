@@ -11,7 +11,7 @@ But several sources can be created with different channel selections.
 * Bassasio plugin: the Bassasio library is able to bypass the ASIO sdk limitations. As a result several ASIO devices can be used at the same time.  
 Additionally, it is possible to create several ASIO sources from the same device with different channel selections (not duplicates).
 
-Due to superiour capabilities we advise the use of the bassasio plugin if you are able to compile and build the plugin for yourself.
+Due to superior capabilities we advise the use of the bassasio plugin if you are able to compile and build the plugin for yourself.
 
 ### Build instructions for bassasio plugin ###
 Build instructions for the other versions of the plugin (portaudio and rtaudio) are similar).
