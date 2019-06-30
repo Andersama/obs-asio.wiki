@@ -31,7 +31,7 @@ Build instructions for the other versiosn of the plugin (portaudio and rtaudio a
 * Git clone this repo : https://github.com/pkviet/obs-asio/ : `git clone https://github.com/pkviet/obs-asio/`
 * In the obs-asio folder: `git checkout asiobass` . This will set obs-asio to the asiobass branch.
 * Git clone obs-studio: `git clone https://github.com/obsproject/obs-studio/`
-* Create a build folder in obs-studio folder; set the variables QTDIR and DepsPath as explained in the build instructions for obs-studio. Hit configure and generate with cmake-gui. Hit Open Project in cmake-gui. Compile obs-studio in RelWithDebInfo setting.
+* Create a build folder in obs-studio folder; set the variables QTDIR and DepsPath as explained in the [build instructions](https://github.com/obsproject/obs-studio/wiki/install-instructions#windows-build-directions) for obs-studio. Hit configure and generate with cmake-gui. Hit Open Project in cmake-gui. Compile obs-studio in RelWithDebInfo setting.
 * Create a build folder in obs-asio folder
 * Open cmake-gui, choosing as build folder : obs-asio/build and main folder: obs-asio.
 * Set the following vars in cmake-gui by clicking "Add Entry":
