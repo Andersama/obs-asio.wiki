@@ -14,7 +14,7 @@ Additionally, it is possible to create several ASIO sources from the same device
 Due to superiour capabilities we advise the use of the bassasio plugin if you are able to compile and build the plugin for yourself.
 
 ### Build instructions for bassasio plugin ###
-Build instructions for the other versiosn of the plugin (portaudio and rtaudio are similar).
+Build instructions for the other versions of the plugin (portaudio and rtaudio) are similar).
 
 #### Prerequisites: ####   
 
