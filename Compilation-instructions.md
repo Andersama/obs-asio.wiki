@@ -19,7 +19,7 @@ Build instructions for the other versiosn of the plugin (portaudio and rtaudio a
 #### Prerequisites: ####   
 
 * Microsoft Visual Studio (tested on VS Community 2015 and 2017 but 2013 should work).
-* Qt  : [donwload ffrom here](https://www.qt.io/download)  
+* Qt  : [donwload from here](https://www.qt.io/download)  
 * cmake-gui [download here](https://cmake.org/download/).    
 * Download bassasio dll and lib from [Bassasio website](https://www.un4seen.com/download.php?bassasio13).    
 (Be careful there are x86 and x64 versions of the dll and lib ; pick the versions according to your OBS Studio binary.)    
@@ -31,17 +31,18 @@ Build instructions for the other versiosn of the plugin (portaudio and rtaudio a
 * Git clone this repo : https://github.com/pkviet/obs-asio/ : `git clone https://github.com/pkviet/obs-asio/`
 * In the obs-asio folder: `git checkout asiobass` . This will set obs-asio to the asiobass branch.
 * Git clone obs-studio: `git clone https://github.com/obsproject/obs-studio/`
+* Create a build folder in obs-studio folder; set the variables QTDIR and DepsPath as explained in the build instructions for obs-studio. Hit configure and generate with cmake-gui. Hit Open Project in cmake-gui. Compile obs-studio in RelWithDebInfo setting.
 * Create a build folder in obs-asio folder
 * Open cmake-gui, choosing as build folder : obs-asio/build and main folder: obs-asio.
 * Set the following vars in cmake-gui by clicking "Add Entry":
   * QTDIR (path) : location of the Qt environment suited for your compiler and architecture; for instance for me it is `C:/Qt/5.10.1/msvc2017_64`
   * LIBOBS_INCLUDE_DIR (path) : location of the libobs subfolder in the source code of OBS Studio; for instance for me it is `C:/obs-studio/libobs`
-  * LIBOBS_LIB (filepath) : location of the obs.lib file; this is in the deps/libobs folder; for instance for me it is: `C:/obs-asio/deps/libobs`
+  * LIBOBS_LIB (filepath) : location of the obs.lib file; this is in the deps/libobs folder; for instance for me it is: `C:/obs-studio/build/libobs/obs.lib`
   * BASS\_ASIO\_INCLUDE_DIR (path): path to the folder where bassasio.h is located; for me it is for instance `E:/Downloads/streaming/bassasio14/c`
-  * BASS\_ASIO\_LIB (path) : path to the folder where bassasio.lib is located. For instance: `E:/Downloads/streaming/bassasio14/c/x64/bassasio.lib`
+  * BASS\_ASIO\_LIB (filepath) : path to the folder where bassasio.lib is located. For instance: `E:/Downloads/streaming/bassasio14/c/x64/bassasio.lib`
 
 * In cmake-gui, hit Configure, Generate and open Visual Studio.    
-* Build in Visual Studio. (You'll want to select a RelWithDeb build.)  
+* Build in Visual Studio. (You'll want to select a RelWithDebInfo build.)  
 * This will create obs-asio.dll in `obs-asio\build\RelWithDebInfo`; copy it with bassasio.dll in obs-studio Program folder: in "C:\Program Files\obs-studio\obs-plugins\64bit\"     
 (if you have compiled the 64 bit versions). 
 * Lastly copy the en-US.ini file from `obs-asio\src\data\locale` to   "C:\Program Files\obs-studio\data\obs-plugins\obs-asio\locale" (create the necessary folders and sub-folders if they don't exist).
