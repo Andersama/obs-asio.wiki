@@ -32,6 +32,9 @@ Build instructions for the other versions of the plugin (portaudio and rtaudio) 
 * In the obs-asio folder: `git checkout asiobass` . This will set obs-asio to the asiobass branch.
 * Git clone obs-studio: `git clone https://github.com/obsproject/obs-studio/`
 * Create a build folder in obs-studio folder; set the variables QTDIR and DepsPath as explained in the [build instructions](https://github.com/obsproject/obs-studio/wiki/install-instructions#windows-build-directions) for obs-studio. Hit configure and generate with cmake-gui. Hit Open Project in cmake-gui. Compile obs-studio in RelWithDebInfo setting.
+  * Actually only libobs needs to be compiled. So it is only necessary to compile the libobs project in Visual Studio.
+  * For those who find it too difficult to compile obs-studio, the obs.dll and obs.lib files are provided in deps/libobs folder of obs-asio.
+    * You still need to git clone obs-studio and to create a build subfolder; additionally create: obs-studio/build/libobs/RelWithDebInfo and copy there obs.lib found in obs-asio/deps/libobs.
 * Create a build folder in obs-asio folder
 * Open cmake-gui, choosing as build folder : obs-asio/build and main folder: obs-asio.
 * Set the following vars in cmake-gui by clicking "Add Entry":
