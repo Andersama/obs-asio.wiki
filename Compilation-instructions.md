@@ -27,8 +27,6 @@ Build instructions for the other versions of the plugin (portaudio and rtaudio) 
 #### Compilation of Asio Plugin. ####
     
 ##### Instructions for compiling the plugin as stand-alone. #####
-![cmake configure step settings](https://i.imgur.com/vXY4TG8.png)
-![cmake variables](https://i.imgur.com/bQCTfiA.png)
 
 * Git clone this repo : https://github.com/pkviet/obs-asio/ : `git clone https://github.com/pkviet/obs-asio/`
 * In the obs-asio folder: `git checkout asiobass` . This will set obs-asio to the asiobass branch.
@@ -39,6 +37,7 @@ Build instructions for the other versions of the plugin (portaudio and rtaudio) 
     * You still need to git clone obs-studio and to create a build subfolder; additionally create: obs-studio/build/libobs/RelWithDebInfo and copy there obs.lib found in obs-asio/deps/libobs.
 * Create a build folder in obs-asio folder
 * Open cmake-gui, choosing as build folder : obs-asio/build and main folder: obs-asio.
+![cmake variables](https://i.imgur.com/bQCTfiA.png)
 * Set the following vars in cmake-gui by clicking "Add Entry":
   * QTDIR (path) : location of the Qt environment suited for your compiler and architecture; for instance for me it is `C:/Qt/5.10.1/msvc2017_64`
   * LIBOBS_INCLUDE_DIR (path) : location of the libobs subfolder in the source code of OBS Studio; for instance for me it is `C:/obs-studio/libobs`
@@ -46,6 +45,7 @@ Build instructions for the other versions of the plugin (portaudio and rtaudio) 
   * BASS\_ASIO\_INCLUDE_DIR (path): path to the folder where bassasio.h is located; for me it is for instance `E:/Downloads/streaming/bassasio14/c`
   * BASS\_ASIO\_LIB (filepath) : path to the folder where bassasio.lib is located. For instance: `E:/Downloads/streaming/bassasio14/c/x64/bassasio.lib`
 
+![cmake configure step settings](https://i.imgur.com/vXY4TG8.png)
 * In cmake-gui, hit Configure, Generate and open Visual Studio.    
 * Build in Visual Studio. (You'll want to select a RelWithDebInfo build.)  
 * This will create obs-asio.dll in `obs-asio\build\RelWithDebInfo`; copy it with bassasio.dll in obs-studio Program folder: in "C:\Program Files\obs-studio\obs-plugins\64bit\"     
