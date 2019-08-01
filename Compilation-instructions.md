@@ -27,7 +27,9 @@ Build instructions for the other versions of the plugin (portaudio and rtaudio) 
 #### Compilation of Asio Plugin. ####
     
 ##### Instructions for compiling the plugin as stand-alone. #####
-   
+![cmake configure step settings](https://i.imgur.com/vXY4TG8.png)
+![cmake variables](https://i.imgur.com/bQCTfiA.png)
+
 * Git clone this repo : https://github.com/pkviet/obs-asio/ : `git clone https://github.com/pkviet/obs-asio/`
 * In the obs-asio folder: `git checkout asiobass` . This will set obs-asio to the asiobass branch.
 * Git clone obs-studio: `git clone https://github.com/obsproject/obs-studio/`
