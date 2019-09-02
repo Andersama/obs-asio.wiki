@@ -10,6 +10,7 @@ The plugin has been tested with the following devices:
 * ESI ESU1808
 * ESI U22 XT
 * Lexicon Omega
+* Behringer UMC204HD
 * Behringer XR18 
 * Behringer X32
 * Swissonic UA-2x2
