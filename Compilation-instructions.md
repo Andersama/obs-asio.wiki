@@ -1,20 +1,23 @@
 ## How to compile and install the plugin ##
 
-There are three versions of the plugin, one built using [RtAudio library](http://www.music.mcgill.ca/~gary/rtaudio/) which is free and open-source,  
+There are four versions of the plugin, one built using [RtAudio library](http://www.music.mcgill.ca/~gary/rtaudio/) which is free and open-source,  
 another relying on [Bassasio library](https://www.un4seen.com/bassasio.html) which is closed-source and free for non-commercial use;  
-and lastly one relying on [Portaudio library](http://portaudio.com/) which is free and open source.
+another again one relying on [Portaudio library](http://portaudio.com/) which is free and open source.
+lastly, the most recent version relies on [Juce library](https://juce.com/)
 
 * RtAudio plugin: due to ASIO sdk limitations it is not possible to load more than one ASIO driver at a time.  
 This means a single ASIO source can be created in OBS. Duplication of the source however is still possible.  
 * Portaudio plugin (released):  due to ASIO sdk limitations it is not possible to load more than one ASIO driver at a time.  
 But several sources can be created with different channel selections.  
 * Bassasio plugin: the Bassasio library is able to bypass the ASIO sdk limitations. As a result several ASIO devices can be used at the same time.  
+* Juce plugin: this plugin has multi-device capability like the bassasio plugin.
+
 Additionally, it is possible to create several ASIO sources from the same device with different channel selections (not duplicates).
 
-Due to superior capabilities we advise the use of the bassasio plugin if you are able to compile and build the plugin for yourself.
+Due to superior capabilities we advise the use of either the juce plugin or the bassasio plugin. The latter will require you to be able to compile and build the plugin for yourself.
 
 ### Build instructions for bassasio plugin ###
-Build instructions for the other versions of the plugin (portaudio and rtaudio) are similar).
+Build instructions for the other versions of the plugin (portaudio, rtaudio and Juce) are similar).
 
 #### Prerequisites: ####   
 
