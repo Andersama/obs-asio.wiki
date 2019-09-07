@@ -14,6 +14,7 @@ The plugin has been tested with the following devices:
 * Behringer XR18 
 * Behringer X32
 * Swissonic UA-2x2
+* Yamaha AG03
 
 The following virtual drivers are also working:
 
