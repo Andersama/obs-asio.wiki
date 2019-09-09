@@ -24,6 +24,7 @@ The following virtual drivers are also working:
 * voicemeeter
 
 Not working:
+* Tascam US-366
 * Line 6 Toneport & POD Studio GX
   * works only on 32-bit OBS -- crappy drivers, Line 6 driver dev team is unreachable.
 * UAD Apollo Twin SUB
