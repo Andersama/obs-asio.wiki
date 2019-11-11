@@ -1,1 +1,1 @@
-not workink ZOOM H5 Multi track assio driver
+not working ZOOM H5 multi track asio driver
