@@ -16,6 +16,7 @@ The plugin has been tested with the following devices:
 * Swissonic UA-2x2
 * Yamaha AG03
 * TC-Helicon GoXLR/GoXLR Mini
+* Zoom H6
 
 The following virtual drivers are also working:
 
