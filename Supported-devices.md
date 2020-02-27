@@ -17,6 +17,7 @@ The plugin has been tested with the following devices:
 * Yamaha AG03
 * TC-Helicon GoXLR/GoXLR Mini
 * Zoom H6
+* PreSonus AudioBox 1818VSL
 
 The following virtual drivers are also working:
 
