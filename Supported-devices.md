@@ -18,6 +18,7 @@ The plugin has been tested with the following devices:
 * TC-Helicon GoXLR/GoXLR Mini
 * Zoom H6
 * PreSonus AudioBox 1818VSL
+* UAD Apollo x6
 
 The following virtual drivers are also working:
 
