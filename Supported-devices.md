@@ -20,6 +20,7 @@ The plugin has been tested with the following devices:
 * Zoom H6
 * PreSonus AudioBox 1818VSL
 * UAD Apollo x6
+* Line 6 Pod Studio UX2
 
 The following virtual drivers are also working:
 
