@@ -20,7 +20,6 @@ The plugin has been tested with the following devices:
 * Zoom H6
 * PreSonus AudioBox 1818VSL
 * UAD Apollo x6
-* Line 6 Pod Studio UX2
 
 The following virtual drivers are also working:
 
@@ -33,6 +32,8 @@ Not working:
 * Tascam US-366
 * Line 6 Toneport & POD Studio GX
   * works only on 32-bit OBS -- crappy drivers, Line 6 driver dev team is unreachable.
+* Line 6 Pod Studio UX2 
+   * Tested with 64-bit OBS, does not work reliably the device driver fails intermittently and OBS becomes unresponsive.
 * UAD Apollo Twin SUB
 * UAD Apollo 8 TB
 * For the UAD devices, use the bassasio version of the plugin (which can not be released so you'll have to compile it, [see here](https://github.com/pkviet/obs-asio/wiki/Compilation-instructions)).
