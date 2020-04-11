@@ -1,7 +1,7 @@
 * The obs-asio plugins allows capture of audio **inputs** of your ASIO device.
 * It's a common misunderstanding that outputs of an asio device can also be captured.
 * In general it's not possible to achieve that. Some asio devices do allow that capability though (ex: Behringer XR18).
-* One workaround is to use `virtual asio audio drivers` provided by DAWS such as Reaper or FL Studio.
+* One workaround is to use `virtual asio audio drivers` provided by DAWS such as Reaper.
 * The following tutorial explains how to use [Reaper](http://reaper.fm/download.php) to that end.
 
 0. Install Reaper and **make sure** ReaRoute is ticked in the install options (it's optional by default).
