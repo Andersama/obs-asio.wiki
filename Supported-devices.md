@@ -21,6 +21,7 @@ The plugin has been tested with the following devices:
 * PreSonus AudioBox 1818VSL
 * UAD Apollo x6
 * TASCAM US - 4x4
+
 The following virtual drivers are also working:
 
 * rearoute (from Reaper DAW)
