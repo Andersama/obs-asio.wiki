@@ -14,6 +14,10 @@ The plugin has been tested with the following devices:
 * Behringer XR18 
 * Behringer X32
 * Behringer Xenyx UFX1604
+* Behringer Xenys Q502USB
+* Behringer Xenys Q802USB
+* Behringer Xenys Q1002USB
+* Behringer Xenys Q1202USB
 * Swissonic UA-2x2
 * Yamaha AG03
 * TC-Helicon GoXLR/GoXLR Mini
