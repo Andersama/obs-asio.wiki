@@ -25,6 +25,7 @@ The plugin has been tested with the following devices:
 * PreSonus AudioBox 1818VSL
 * UAD Apollo x6
 * TASCAM US - 4x4
+* Allen & Heath SQ-6
 
 The following virtual drivers are also working:
 
