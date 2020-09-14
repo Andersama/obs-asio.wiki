@@ -27,6 +27,7 @@ The plugin has been tested with the following devices:
 * TASCAM US - 4x4
 * Allen & Heath SQ-6
 * Allen & Heath QU-32
+
 The following virtual drivers are also working:
 
 * rearoute (from Reaper DAW)
