@@ -26,7 +26,7 @@ The plugin has been tested with the following devices:
 * UAD Apollo x6
 * TASCAM US - 4x4
 * Allen & Heath SQ-6
-* Allen & Heath QU-32
+* [Allen & Heath QU-32 / QU Series](https://github.com/Andersama/obs-asio/wiki/A&H-QU-32---QU-Series-to-OBS)
 
 The following virtual drivers are also working:
 
