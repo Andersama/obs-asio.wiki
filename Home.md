@@ -11,8 +11,8 @@ alt="IDonateE"/></a>
 
 
 The released plugin comes in three versions:
-* version 3 : based on Bassasio library; it is very stable. It has multi-device capability, which means that in obs-studio, you'll be able to use several asio devices at the same time.
-* version 2 : based on Juce library; more stable than v1. It has multi-device capability.    
+
+* version 2 & 3: based on Juce library; more stable than v1. It has multi-device capability.    
 * version 1 : based on portaudio library. This version is deprecated; use it only if you have some bug with versions 2 or 3.
 
 The plugin v1 and v2 was compiled using our [openAsio sdk](https://github.com/Andersama/portaudio/tree/openasio/openasio_sdk) which expands on [SAR asio sdk](https://github.com/eiz/SynchronousAudioRouter/blob/master/SarAsio/tinyasio.cpp) and is fully GPL compliant.
