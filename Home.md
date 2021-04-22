@@ -4,8 +4,7 @@ Welcome to the obs-asio wiki!
 
 There are several releases of the plugin with different underlying libraries. The most stable as of writing is the one based on the Juce library as such we've dropped the other libraries.
 
-The plugin v1 and v2 was compiled using our [openAsio sdk](https://github.com/Andersama/portaudio/tree/openasio/openasio_sdk) which expands on [SAR asio sdk](https://github.com/eiz/SynchronousAudioRouter/blob/master/SarAsio/tinyasio.cpp) and is fully GPL compliant.
-The version 3 does not use either asio sdk nor bassasio headers; it only loads the bassasio dll at runtime. It's fully GPL compliant which allows us to distribute it.
+Source code for all versions of the plugin is available on their corresponding branches. Some plugins here rely on [openAsio sdk](https://github.com/Andersama/portaudio/tree/openasio/openasio_sdk) which expands on [SAR asio sdk](https://github.com/eiz/SynchronousAudioRouter/blob/master/SarAsio/tinyasio.cpp) to be fully GPL compliant.
 
 To download the plugin, check the [Release section](https://github.com/Andersama/obs-asio/releases).
 For further instructions, check this wiki.
