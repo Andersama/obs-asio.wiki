@@ -2,18 +2,7 @@ Welcome to the obs-asio wiki!
 
 **Authors:** **Andersama** (lead) and **pkv**
 
-## Donations
-We invested a lot of our time in making this plugin, which we release free of charge.
-If you find this plugin useful, consider donating. Even one buck is that much going to buy ourselves a burger !
-
-<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NXB942R9EXY5E&source=url" target="_blank"><img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" 
-alt="IDonateE"/></a>
-
-
-The released plugin comes in three versions:
-
-* version 2 & 3: based on Juce library; more stable than v1. It has multi-device capability.    
-* version 1 : based on portaudio library. This version is deprecated; use it only if you have some bug with versions 2 or 3.
+There are several releases of the plugin with different underlying libraries. The most stable as of writing is the one based on the Juce library as such we've dropped the other libraries.
 
 The plugin v1 and v2 was compiled using our [openAsio sdk](https://github.com/Andersama/portaudio/tree/openasio/openasio_sdk) which expands on [SAR asio sdk](https://github.com/eiz/SynchronousAudioRouter/blob/master/SarAsio/tinyasio.cpp) and is fully GPL compliant.
 The version 3 does not use either asio sdk nor bassasio headers; it only loads the bassasio dll at runtime. It's fully GPL compliant which allows us to distribute it.
